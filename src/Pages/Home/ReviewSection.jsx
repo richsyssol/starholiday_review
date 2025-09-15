@@ -293,12 +293,12 @@ const GoodExperiencePage = ({ rating, goBack }) => {
           className="flex flex-col items-center text-indigo-600 hover:text-indigo-800 transition-colors duration-300"
         >
           <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-2">
-            <FaGoogle className="text-2xl text-red-500" />
+            <FaGoogle className="text-2xl text-blue-500" />
           </div>
           <span className="text-sm">Google</span>
         </button>
 
-        <button
+        {/* <button
           onClick={() => openReviewPlatform("facebook")}
           className="flex flex-col items-center text-indigo-600 hover:text-indigo-800 transition-colors duration-300"
         >
@@ -325,7 +325,7 @@ const GoodExperiencePage = ({ rating, goBack }) => {
             <FaInstagram className="text-2xl text-blue-400" />
           </div>
           <span className="text-sm">Instagram</span>
-        </button>
+        </button> */}
       </div>
 
       <div className="text-center text-gray-500 text-sm">
