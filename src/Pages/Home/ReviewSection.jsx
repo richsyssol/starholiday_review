@@ -7,6 +7,7 @@ import {
   FaArrowLeft,
   FaCheckCircle,
   FaInstagram,
+  FaYoutube,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { logo } from "../../assets";
@@ -251,11 +252,12 @@ const GoodExperiencePage = ({ rating, goBack }) => {
   const openReviewPlatform = (platform) => {
     // These would be replaced with your actual URLs
     const urls = {
-      google: "https://google.com/reviews",
-      facebook: "https://facebook.com/reviews",
-      twitter:
-        "https://twitter.com/intent/tweet?text=Great experience with Company Name!",
-      instagram: "",
+      google:
+        "https://www.google.com/search?sca_esv=2ad822d8a9922be6&sxsrf=AE3TifMw_dp_b2noupNR8hHMe1f2YORWTA:1757911435341&q=star+holiday+home+saputara&si=AMgyJEtREmoPL4P1I5IDCfuA8gybfVI2d5Uj7QMwYCZHKDZ-E4vSVjBk3oKlU-MV3L56ZpzsAp3gL7ZHOImVa4jj5LHSzlwFA4jOmTMLd6rXIjuufddZG4ogVHIwjMVN9IIsNfZoPMqkYVsL5zEdIRd4lP7XgNoFlA%3D%3D&ved=1t:247458&ictx=111&biw=1478&bih=708&dpr=1.3",
+      facebook: "https://www.facebook.com/starholidayhomeandhillresort",
+      youtube:
+        "https://www.youtube.com/results?search_query=star+holiday+home+saputara",
+      instagram: "https://www.instagram.com/starholidayhome/",
     };
 
     window.open(urls[platform], "_blank");
@@ -307,22 +309,22 @@ const GoodExperiencePage = ({ rating, goBack }) => {
         </button>
 
         <button
-          onClick={() => openReviewPlatform("twitter")}
+          onClick={() => openReviewPlatform("youtube")}
           className="flex flex-col items-center text-indigo-600 hover:text-indigo-800 transition-colors duration-300"
         >
           <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-2">
-            <FaXTwitter className="text-2xl text-blue-400" />
+            <FaYoutube className="text-2xl text-blue-400" />
           </div>
-          <span className="text-sm">Twitter</span>
+          <span className="text-sm">Youtube</span>
         </button>
         <button
-          onClick={() => openReviewPlatform("twitter")}
+          onClick={() => openReviewPlatform("instagram")}
           className="flex flex-col items-center text-indigo-600 hover:text-indigo-800 transition-colors duration-300"
         >
           <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-2 ">
             <FaInstagram className="text-2xl text-blue-400" />
           </div>
-          <span className="text-sm">Twitter</span>
+          <span className="text-sm">Instagram</span>
         </button>
       </div>
 
